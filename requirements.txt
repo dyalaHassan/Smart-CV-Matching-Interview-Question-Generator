@@ -1,0 +1,13 @@
+flask
+joblib
+numpy
+scikit-learn
+nltk
+networkx
+matplotlib
+sentence-transformers
+# One of these PDF libraries (use the one you already have installed):
+PyMuPDF
+pdfplumber
+# Optional (only if you want Gemini answers, otherwise evidence-only works):
+google-generativeai
